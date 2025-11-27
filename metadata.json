@@ -1,0 +1,7 @@
+{
+  "name": "Apex Velocity Gear",
+  "description": "Premium e-commerce platform for extreme racing pilots featuring AI assistance and global track location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
